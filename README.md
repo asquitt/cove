@@ -2,10 +2,6 @@
 
 An iPhone planner for adults with ADHD: capture a thought, pick what matters today, and finish it.
 
-`Swift` `SwiftUI` `SwiftData` `XCTest`
-
-## Overview
-
 Most to-do apps make you organize before you can act. Cove keeps it small. You write down one thought, Cove suggests whether to **do**, **keep**, or **let go** of it, and actionable items go into a short daily plan: **three Anchor tasks and two Side quests**.
 
 The current build is a four-week field study that tests one question: does this approach help people choose and finish what matters each week?

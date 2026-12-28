@@ -332,9 +332,6 @@ private var tasks: [Task]
 private var pendingTasks: [Task]
 ```
 
-## Progress Tracking
-See `PROGRESS.md` for current phase, completed features, and next steps.
-
 ## Quick Commands
 
 ```bash
@@ -368,7 +365,6 @@ open -a Simulator
 ## ALWAYS
 - Verify builds compile before committing app-code or Xcode-project changes
 - Verify AI changes deterministically; run a separately labeled live-provider probe only when approved credentials are available
-- Update PROGRESS.md after completing features
 - Follow the Daily Contract principle: small, focused commits
 - Commit coherent verified changes; push once at the requested or final handoff boundary
 
